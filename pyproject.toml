@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seevomap"
+version = "0.1.0"
+description = "CLI & SDK for SeevoMap — AI Research Knowledge Graph"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+keywords = ["ai-research", "knowledge-graph", "auto-research", "evolutionary-search"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["requests>=2.20"]
+
+[project.scripts]
+seevomap = "seevomap.cli:main"
+
+[project.urls]
+Homepage = "https://huggingface.co/spaces/akiwatanabe/seevomap"
+Repository = "https://github.com/Zhouzone/seevomap-cli"
+Dataset = "https://huggingface.co/datasets/akiwatanabe/seevomap-graph"
