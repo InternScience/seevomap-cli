@@ -2,7 +2,7 @@
 
 > CLI & Python SDK for the AI Research Knowledge Graph
 
-SeevoMap gives your auto-research agent access to **3,000+ execution-grounded research records** — real experiments with real code diffs and real results, not just paper abstracts.
+SeevoMap gives your auto-research agent access to **4,000+ execution-grounded research records** — real experiments with real code diffs and real results, not just paper abstracts.
 
 Every node in the graph is an actual auto-research execution record:
 - **Idea** — what was tried

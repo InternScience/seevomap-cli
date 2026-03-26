@@ -55,6 +55,26 @@ def main():
     p_local_rm = local_sub.add_parser("remove", help="Remove a local node")
     p_local_rm.add_argument("node_id", help="Node ID to remove")
 
+    # setup
+    p_setup = subparsers.add_parser("setup", help="Install SeevoMap skill into an AI coding tool")
+    setup_sub = p_setup.add_subparsers(dest="setup_tool")
+    setup_sub.add_parser("claude-code", help="Install skill into Claude Code (~/.claude/skills/seevomap/)")
+    setup_sub.add_parser("codex", help="Install skill into Codex (~/.codex/skills/seevomap/ or $CODEX_HOME/skills/seevomap/)")
+
+    # run
+    p_run = subparsers.add_parser("run", help="Run an autoresearch loop with SeevoMap context")
+    p_run.add_argument("--source", required=True, help="Source file the agent modifies (e.g. train.py)")
+    p_run.add_argument("--eval-command", required=True, help="Evaluation command (e.g. 'uv run train.py')")
+    p_run.add_argument("--metric", required=True, help="Metric name to optimize (e.g. val_bpb)")
+    p_run.add_argument("--goal", default="minimize", choices=["minimize", "min", "maximize", "max"],
+                        help="Optimization direction (default: minimize)")
+    p_run.add_argument("--steps", type=int, default=10, help="Number of iterations (default: 10)")
+    p_run.add_argument("--additional-instructions", default="",
+                        help="Extra context for the agent (use $(seevomap inject '...') for community context)")
+    p_run.add_argument("--agent", default="claude", help="Agent CLI to use: claude or codex (default: claude)")
+    p_run.add_argument("--model", default=None, help="LLM model override for the agent")
+    p_run.add_argument("--log-file", default="results.tsv", help="Output TSV log file (default: results.tsv)")
+
     # review (maintainer)
     p_review = subparsers.add_parser("review", help="Review pending nodes (maintainer)")
     p_review.add_argument("--pending", action="store_true", help="List pending nodes")
@@ -139,6 +159,32 @@ def main():
                     print(f"Not found: {args.node_id}")
             else:
                 print("Usage: seevomap local add <file> | list | remove <id>")
+
+        elif args.command == "setup":
+            if args.setup_tool == "claude-code":
+                from seevomap.setup import setup_claude_code
+                setup_claude_code()
+            elif args.setup_tool == "codex":
+                from seevomap.setup import setup_codex
+                setup_codex()
+            else:
+                print("Usage: seevomap setup claude-code | codex")
+                sys.exit(1)
+
+        elif args.command == "run":
+            from seevomap.runner import run, RunConfig
+            cfg = RunConfig(
+                source=args.source,
+                eval_command=args.eval_command,
+                metric=args.metric,
+                goal=args.goal,
+                steps=args.steps,
+                additional_instructions=args.additional_instructions,
+                agent=args.agent,
+                model=args.model,
+                log_file=args.log_file,
+            )
+            run(cfg)
 
         elif args.command == "review":
             if args.pending:
