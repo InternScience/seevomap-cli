@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "seevomap"
 version = "0.1.0"
-description = "CLI & SDK for SeevoMap — AI Research Knowledge Graph"
+description = "CLI & Python SDK for SeevoMap community-guided autoresearch"
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.8"
@@ -28,6 +28,8 @@ dependencies = ["requests>=2.20"]
 seevomap = "seevomap.cli:main"
 
 [project.urls]
-Homepage = "https://huggingface.co/spaces/akiwatanabe/seevomap"
+Homepage = "https://zhouzone.github.io/SeevoMap/"
+Documentation = "https://zhouzone.github.io/SeevoMap/#/docs/quickstart"
+Space = "https://huggingface.co/spaces/akiwatanabe/seevomap"
 Repository = "https://github.com/Zhouzone/seevomap-cli"
 Dataset = "https://huggingface.co/datasets/akiwatanabe/seevomap-graph"

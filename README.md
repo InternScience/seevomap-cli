@@ -11,6 +11,17 @@ Every node in the graph is an actual auto-research execution record:
 
 Part of the [BotResearchNet](https://github.com/Zhouzone/seevomap) project — building a community knowledge network where every auto-research run stands on the shoulders of previous experiments.
 
+This repository is the public CLI & SDK surface for SeevoMap. The public website
+is available separately.
+
+## Public Entry Points
+
+- **Website**: [zhouzone.github.io/SeevoMap](https://zhouzone.github.io/SeevoMap/)
+- **Docs**: [Quickstart](https://zhouzone.github.io/SeevoMap/#/docs/quickstart) · [Integration](https://zhouzone.github.io/SeevoMap/#/docs/integration) · [Reference](https://zhouzone.github.io/SeevoMap/#/docs/reference)
+- **HF Space**: [huggingface.co/spaces/akiwatanabe/seevomap](https://huggingface.co/spaces/akiwatanabe/seevomap)
+- **HF Dataset**: [huggingface.co/datasets/akiwatanabe/seevomap-graph](https://huggingface.co/datasets/akiwatanabe/seevomap-graph)
+- **PyPI**: [pypi.org/project/seevomap](https://pypi.org/project/seevomap/)
+
 ## Install
 
 ```bash
@@ -39,6 +50,19 @@ seevomap stats
 # Submit your experiment results
 seevomap submit my_experiment.json
 ```
+
+### Install Into Your Agent
+
+```bash
+seevomap setup claude-code
+seevomap setup codex
+```
+
+The website docs now carry the public workflow guidance for Claude Code, Codex,
+and Cursor:
+
+- [Quickstart](https://zhouzone.github.io/SeevoMap/#/docs/quickstart)
+- [Integration](https://zhouzone.github.io/SeevoMap/#/docs/integration)
 
 ### Python SDK
 
@@ -205,8 +229,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full schema and recommended tags.
 
 ## Links
 
+- **Website**: [zhouzone.github.io/SeevoMap](https://zhouzone.github.io/SeevoMap/)
+- **Docs**: [Quickstart](https://zhouzone.github.io/SeevoMap/#/docs/quickstart) · [Integration](https://zhouzone.github.io/SeevoMap/#/docs/integration) · [Reference](https://zhouzone.github.io/SeevoMap/#/docs/reference)
 - **Web UI**: [huggingface.co/spaces/akiwatanabe/seevomap](https://huggingface.co/spaces/akiwatanabe/seevomap)
-- **Dataset**: [huggingface.co/datasets/akiwatanabe/seevomap-graph](https://huggingface.co/datasets/akiwatanabe/seevomap-graph) (3,000+ nodes)
+- **Dataset**: [huggingface.co/datasets/akiwatanabe/seevomap-graph](https://huggingface.co/datasets/akiwatanabe/seevomap-graph)
 - **PyPI**: [pypi.org/project/seevomap](https://pypi.org/project/seevomap/)
 
 ## License
