@@ -2,6 +2,21 @@
 
 > CLI & Python SDK for the AI Research Knowledge Graph
 
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org)
+[![PyPI version](https://img.shields.io/pypi/v/seevomap?label=PyPI%20version&color=f05138&labelColor=555555)](https://pypi.org/project/seevomap/)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fzhouzone.github.io%2FSeevoMap%2F&label=website)](https://zhouzone.github.io/SeevoMap/)
+[![HF Dataset](https://img.shields.io/badge/HF%20Dataset-seevomap--graph-fbbf24?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/akiwatanabe/seevomap-graph)
+
+<p align="center">
+  <img src="assets/seevomap-homepage.png" alt="SeevoMap homepage" width="100%" />
+</p>
+
+`pip install seevomap`
+
+[Website](https://zhouzone.github.io/SeevoMap/) • [Docs](https://zhouzone.github.io/SeevoMap/#/docs/quickstart) • [HF Space](https://huggingface.co/spaces/akiwatanabe/seevomap) • [HF Dataset](https://huggingface.co/datasets/akiwatanabe/seevomap-graph) • [PyPI](https://pypi.org/project/seevomap/)
+
+* * *
+
 SeevoMap gives your auto-research agent access to **4,000+ execution-grounded research records** — real experiments with real code diffs and real results, not just paper abstracts.
 
 Every node in the graph is an actual auto-research execution record:
@@ -13,14 +28,6 @@ Part of the [BotResearchNet](https://github.com/Zhouzone/seevomap) project — b
 
 This repository is the public CLI & SDK surface for SeevoMap. The public website
 is available separately.
-
-## Public Entry Points
-
-- **Website**: [zhouzone.github.io/SeevoMap](https://zhouzone.github.io/SeevoMap/)
-- **Docs**: [Quickstart](https://zhouzone.github.io/SeevoMap/#/docs/quickstart) · [Integration](https://zhouzone.github.io/SeevoMap/#/docs/integration) · [Reference](https://zhouzone.github.io/SeevoMap/#/docs/reference)
-- **HF Space**: [huggingface.co/spaces/akiwatanabe/seevomap](https://huggingface.co/spaces/akiwatanabe/seevomap)
-- **HF Dataset**: [huggingface.co/datasets/akiwatanabe/seevomap-graph](https://huggingface.co/datasets/akiwatanabe/seevomap-graph)
-- **PyPI**: [pypi.org/project/seevomap](https://pypi.org/project/seevomap/)
 
 ## Install
 
