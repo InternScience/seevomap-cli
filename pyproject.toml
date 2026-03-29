@@ -28,8 +28,8 @@ dependencies = ["requests>=2.20"]
 seevomap = "seevomap.cli:main"
 
 [project.urls]
-Homepage = "https://zhouzone.github.io/SeevoMap/"
-Documentation = "https://zhouzone.github.io/SeevoMap/#/docs/quickstart"
+Homepage = "https://internscience.github.io/SeevoMap-Home/"
+Documentation = "https://internscience.github.io/SeevoMap-Home/#/docs/quickstart"
 Space = "https://huggingface.co/spaces/akiwatanabe/seevomap"
-Repository = "https://github.com/Zhouzone/seevomap-cli"
+Repository = "https://github.com/InternScience/seevomap-cli"
 Dataset = "https://huggingface.co/datasets/akiwatanabe/seevomap-graph"

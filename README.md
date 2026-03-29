@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org)
 [![PyPI version](https://img.shields.io/pypi/v/seevomap?label=PyPI%20version&color=f05138&labelColor=555555)](https://pypi.org/project/seevomap/)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fzhouzone.github.io%2FSeevoMap%2F&label=website)](https://zhouzone.github.io/SeevoMap/)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Finternscience.github.io%2FSeevoMap-Home%2F&label=website)](https://internscience.github.io/SeevoMap-Home/)
 [![HF Dataset](https://img.shields.io/badge/HF%20Dataset-seevomap--graph-fbbf24?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/akiwatanabe/seevomap-graph)
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 `pip install seevomap`
 
-[Website](https://zhouzone.github.io/SeevoMap/) • [Docs](https://zhouzone.github.io/SeevoMap/#/docs/quickstart) • [HF Space](https://huggingface.co/spaces/akiwatanabe/seevomap) • [HF Dataset](https://huggingface.co/datasets/akiwatanabe/seevomap-graph) • [PyPI](https://pypi.org/project/seevomap/)
+[Website](https://internscience.github.io/SeevoMap-Home/) • [Docs](https://internscience.github.io/SeevoMap-Home/#/docs/quickstart) • [HF Space](https://huggingface.co/spaces/akiwatanabe/seevomap) • [HF Dataset](https://huggingface.co/datasets/akiwatanabe/seevomap-graph) • [PyPI](https://pypi.org/project/seevomap/)
 
 * * *
 
@@ -68,8 +68,8 @@ seevomap setup codex
 The website docs now carry the public workflow guidance for Claude Code, Codex,
 and Cursor:
 
-- [Quickstart](https://zhouzone.github.io/SeevoMap/#/docs/quickstart)
-- [Integration](https://zhouzone.github.io/SeevoMap/#/docs/integration)
+- [Quickstart](https://internscience.github.io/SeevoMap-Home/#/docs/quickstart)
+- [Integration](https://internscience.github.io/SeevoMap-Home/#/docs/integration)
 
 ### Python SDK
 
@@ -236,8 +236,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full schema and recommended tags.
 
 ## Links
 
-- **Website**: [zhouzone.github.io/SeevoMap](https://zhouzone.github.io/SeevoMap/)
-- **Docs**: [Quickstart](https://zhouzone.github.io/SeevoMap/#/docs/quickstart) · [Integration](https://zhouzone.github.io/SeevoMap/#/docs/integration) · [Reference](https://zhouzone.github.io/SeevoMap/#/docs/reference)
+- **Website**: [internscience.github.io/SeevoMap-Home](https://internscience.github.io/SeevoMap-Home/)
+- **Docs**: [Quickstart](https://internscience.github.io/SeevoMap-Home/#/docs/quickstart) · [Integration](https://internscience.github.io/SeevoMap-Home/#/docs/integration) · [Reference](https://internscience.github.io/SeevoMap-Home/#/docs/reference)
 - **Web UI**: [huggingface.co/spaces/akiwatanabe/seevomap](https://huggingface.co/spaces/akiwatanabe/seevomap)
 - **Dataset**: [huggingface.co/datasets/akiwatanabe/seevomap-graph](https://huggingface.co/datasets/akiwatanabe/seevomap-graph)
 - **PyPI**: [pypi.org/project/seevomap](https://pypi.org/project/seevomap/)
